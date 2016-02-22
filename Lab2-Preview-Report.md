@@ -37,7 +37,7 @@ Storage devices are classified in two main types: block devices and flash device
 * **Related parts of our lab**   
 In this lab, we have to download many applications on the board's flash memory.
 
-**reference**   
+## Reference   
 [Boot loader](https://wiki.archlinux.org/index.php/Boot_loaders)   
 [TFTP](https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol)
 
