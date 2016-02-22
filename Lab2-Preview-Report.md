@@ -2,7 +2,6 @@
 * Booting process of an embedded system board
 * OS kernel and file system   
 
-
 ## Booting process of an embedded system board
 * Introduction   
 Install kermit-> Install Uboot(a kind of bootloader)-> Set TFTP-> Download kernel and rootf for Uboot   
@@ -25,10 +24,12 @@ or followed by ? to see other options.
 ```
 ## OS kernel and file system
 * Introduction
+OS is the abbreviation of operating system. It is in charge of memory allocation, scheduling, synchronize and so on. OS has to be bug-free and very reliable.   
+File system is in charge of file management. It should know the location of each file and directory and make good use of the hardware.
 * Related parts of our labs
+Every machine need to own an operating system and file system to manage and implement the basic instruction. That is why we need to install the kernel and filesystem for the ARM board in this lab!
 
-
-## Block vs. flash
+## Supplement: Block vs. flash
 * Introduction   
 Storage devices are classified in two main types: block devices and flash devices. Block devices can be read and written to on a per-block basis, without erasing. Raw flash devices then are driven by a controller on the SoC. They can be read, but writing requires erasing, and often occurs on a larger size than the “block" size.
 * Related parts of our lab   
