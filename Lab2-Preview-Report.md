@@ -1,14 +1,23 @@
 ## Topics
+### Required
+* Booting process of an embedded system board
+* OS kernel and file system
+### Supplement
 * What is Kermit?
 * What is bootloader? 
 * What is tftp?
 * Block vs. flash
-
-## What is Kermit?
-* Introduction
-Kermit is a computer file transfer/management protocol.The Kermit protocol supports text and binary file , and is implemented on hundreds of different computer and operating system platforms.
-* Related parts of our lab   
-In our course, we have to deal with many kind of tools and boards, which may be invented for different computers or platforms. So the high compatibility of Kermit is why we choose it for our file transfer protocol. 
+## Booting process of an embedded system board
+* Introduction   
+Install kermit-> Install Uboot(a kind of bootloader)-> Set TFTP-> Download kernel and rootf for Uboot   
+**What's kermit?**   
+Kermit is a computer file transfer/management protocol.The Kermit protocol supports text and binary file , and is implemented on hundreds of different computer and operating system platforms.   
+**What's bootloader?**   
+The boot loader is the first piece of software started by the BIOS or UEFI. It is responsible for loading the kernel with the wanted kernel parameters, and initial RAM disk before initiating the boot process. U-boot is the standard bootloader used in ARM boards. U-boot to ARM is just like windows to desktop. Thus it's very important for ARM.   
+**What's TFTP?**   
+TFTP is the abbreviation of Trivial File Transfer Protocol. We can easily see that it is a protocol for file transfer, so we can view it as another form of filezilla! The primary uses of TFTP are in the early stages of nodes booting from a local area network. It has been used for this application because it is very simple to implement. Here we need to download large files (kernel and rootfs) to memory for U-boot. Because of the simplicity of TFTP, we resort ot TFTP!   
+* Related parts of our labs   
+We will do our labs on Nitrogen6X in the future, it's important that we set all the thing down and understand the basic setup for the board.
 * Other  
 Start kermit and the terminal should show this:
 ```
@@ -18,23 +27,10 @@ Type the escape character followed by C to get back,
 or followed by ? to see other options.
 ----------------------------------------------------
 ```
+## OS kernel and file system
+* Introduction
+* Related parts of our labs
 
-
-## What is bootloader
-* Introduction   
-The boot loader is the first piece of software started by the BIOS or UEFI. It is responsible for loading the kernel with the wanted kernel parameters, and initial RAM disk before initiating the boot process.
-* Related parts of our lab   
-U-boot is the standard bootloader used in ARM boards. U-boot to ARM is just like windows to desktop. Thus it's very important for ARM.
-* Questions about the topic or our lab   
-According to wikipedia, boot loader is the first piece of software start by the BIOS. So what is the first program started bt the computer, file system or OS?
-
-## What is tftp
-* Introduction   
-TFTP is the abbreviation of Trivial File Transfer Protocol. We can easily see that it is a protocol for file transfer, so we can view it as another form of filezilla! The primary uses of TFTP are in the early stages of nodes booting from a local area network. It has been used for this application because it is very simple to implement.
-* Related parts of our lab   
-Here we need to download large files (kernel and rootfs) to memory for U-boot. Because of the simplicity of TFTP, we resort ot TFTP!   
-* Questions about the topic or our lab   
-Are there any other uses of tftp except for booting?
 
 ## Block vs. flash
 * Introduction   
