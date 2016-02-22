@@ -1,12 +1,6 @@
 ## Topics
-### Required
 * Booting process of an embedded system board
 * OS kernel and file system
-### Supplement
-* What is Kermit?
-* What is bootloader? 
-* What is tftp?
-* Block vs. flash
 ## Booting process of an embedded system board
 * Introduction   
 Install kermit-> Install Uboot(a kind of bootloader)-> Set TFTP-> Download kernel and rootf for Uboot   
