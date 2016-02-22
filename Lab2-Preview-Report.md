@@ -1,6 +1,8 @@
 ## Topics
 * Booting process of an embedded system board
-* OS kernel and file system
+* OS kernel and file system   
+
+
 ## Booting process of an embedded system board
 * Introduction   
 Install kermit-> Install Uboot(a kind of bootloader)-> Set TFTP-> Download kernel and rootf for Uboot   
