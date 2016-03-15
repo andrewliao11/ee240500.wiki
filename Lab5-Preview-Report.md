@@ -15,7 +15,7 @@ They have something like a mass attached to a spring inside an outer case. When 
 In capacitive accelerometer, the mass is attached to a potentiometer (variable resistor), a bit like a volume control, which turns an electric current up or down according to the size of the force acting on it.   
 ![cap](http://cdn4.explainthatstuff.com/capacitive-accelerometer.png)
 * **Related parts of our labs**   
-
+In this lab, we will use FRDM-KL25Z to capture data, and maybe we can use it in our midterm project!
 
 ## Web framework like ruby on rails, django, etc.
 * **Introduction**   
@@ -31,9 +31,7 @@ Ruby on Rails is a web application framework written in Ruby under MIT License. 
 Rails is as close to English as it gets. It uses what’s known as an internal DSL(Domain-specific language), extending Ruby with its own semantics. Constructing a DSL is always dangerous as you are effectively developing a new language.   
 
 * **Related parts of our labs**   
-
-* **Questions about the topic or our lab**   
+In this lab, we will have to setup an httpd server on Nitrogen6X so we have to understand a little about network framework.
 
 **reference**   
 [How accelerometers work?](http://www.explainthatstuff.com/accelerometers.html)   
-[cmake on wiki](https://en.wikipedia.org/wiki/CMake)
