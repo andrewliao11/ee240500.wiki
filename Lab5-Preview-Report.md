@@ -17,11 +17,16 @@ In capacitive accelerometer, the mass is attached to a potentiometer (variable r
 
 ## Web framework like ruby on rails, django, etc.
 * **Introduction**   
-A web framework is a software framework that is designed to support the development of web applications. Web frameworks aim to alleviate the overhead associated with common activities performed in web development.    
-**Ruby on rails**
+A web framework is a software framework that is designed to support the development of web applications. Web frameworks aim to alleviate the overhead associated with common activities performed in web development.  
+    **Django**  
+Django is a free and open-source web framework, written in Python, which follows the model–view–controller (MVC). It is maintained by the Django Software Foundation (DSF).    
+    * What's the advantages of Djando?  
+    Djando follow explicit is betten than implicit(a core principle of Python), resulting in code that is very readable even for people that are not familiar with the framework. A project in Django is organized around apps.  Each app has its own models, controllers, views and tests and feels like a small project. Django projects are basically a collection of apps, with each app being responsible for a particular subsystem.  
+
+    **Ruby on rails**   
 Ruby on Rails is a web application framework written in Ruby under MIT License. It is a model–view–controller (MVC) framework, providing default structures for a database, a web service, and web pages. It encourages the use of web standards such as JSON or XML for data transfer, and HTML, CSS and JavaScript for display and user interfacing.   
-* What are the Benefits of Ruby on Rails?   
-Rails is as close to English as it gets (unless you are using COBOL). It uses what’s known as an internal DSL, extending Ruby with its own semantics. Constructing a DSL is always dangerous as you are effectively developing a new language.
+    * What are the Benefits of Ruby on Rails?   
+Rails is as close to English as it gets. It uses what’s known as an internal DSL(Domain-specific language), extending Ruby with its own semantics. Constructing a DSL is always dangerous as you are effectively developing a new language.   
 
 * **Related parts of our labs**   
 
