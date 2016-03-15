@@ -10,7 +10,7 @@ There are differnet types of accelerometers, some examples are like:
 They have something like a mass attached to a spring inside an outer case. When they accelerate, the case moves off immediately but the mass lags behind and the spring stretches with a force that corresponds to the acceleration.   
 ![mec](http://cdn4.explainthatstuff.com/mechanical-accelerometer.png)
 ### Capacitive Accelerometer
-In capacitive accelerometer, the mass is attached to a potentiometer (variable resistor), a bit like a volume control, which turns an electric current up or down according to the size of the force acting on it. 
+In capacitive accelerometer, the mass is attached to a potentiometer (variable resistor), a bit like a volume control, which turns an electric current up or down according to the size of the force acting on it.    
 ![cap](http://cdn4.explainthatstuff.com/capacitive-accelerometer.png)
 * **Related parts of our labs**   
 
