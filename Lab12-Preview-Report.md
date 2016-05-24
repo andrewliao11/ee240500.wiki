@@ -4,7 +4,7 @@
 
 ## OpenCV or image processing libraries
 * **Introduction**   
-[OpenCV](http://opencv.org/) is a library of programming functions mainly aimed at real-time computer vision. It is [open source on github](https://github.com/Itseez/opencv), if you want to add something you can push your merge request.OpenCV is written in **C++** and its primary interface is in C++, but it still retains a less comprehensive though extensive older C interface. There are bindings in **Python, Java and MATLAB/OCTAVE**. The API for these interfaces can be found in the online documentation. Wrappers in other languages such as C#, Perl and Ruby have been developed to encourage adoption by a wider audience.      
+[OpenCV](http://opencv.org/) is a library of programming functions mainly aimed at real-time computer vision. It is also an [open source on github](https://github.com/Itseez/opencv), if you want to add something you can push your merge request.OpenCV is written in **C++** and its primary interface is in C++, but it still retains a less comprehensive though extensive older C interface. There are bindings in **Python, Java and MATLAB/OCTAVE**. The API for these interfaces can be found in the online documentation. Wrappers in other languages such as C#, Perl and Ruby have been developed to encourage adoption by a wider audience.      
 OpenCV is binding with python!
 ![](http://1.bp.blogspot.com/-QSMSic3f_j8/TbwFSb4fJAI/AAAAAAAAAKk/zMNELOGe1_E/s1600/logoweblarge640_480.png)
 * **Related parts of our labs**   
