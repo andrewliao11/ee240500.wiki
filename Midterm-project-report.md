@@ -3,7 +3,7 @@ Implement self-parking system on website. All code are written in Javascript.
 ## Concept
 Nowadays, self-driving is a red hot topic in machine learning and computer vision. Here I implement an algorithm to park the car autimatically(backward/forward parking).
 
-## 4 different modes
+## 5 different modes
 1. Keyboard   
     Use keyboard to control the car.
 2. Shortest   
