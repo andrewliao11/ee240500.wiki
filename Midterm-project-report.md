@@ -1,4 +1,4 @@
-# Sel-Parking System
+# Self-Parking System
 Implement self-parking system on website. All code are written in Javascript.
 ## Concept
 Nowadays, self-driving is a red hot topic in machine learning and computer vision. Here I implement an algorithm to park the car autimatically(backward/forward parking).
@@ -55,3 +55,5 @@ Record the path on the screen, and flush whenever the change mode
 ![](https://github.com/andrewliao11/ee240500/blob/master/record_path.png?raw=true)
 ## Demo video
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/_JEWey38MZ0/0.jpg)](https://www.youtube.com/watch?v=_JEWey38MZ0)
+
+for more information, just head to [Self-Parking-System](https://github.com/andrewliao11/Self-Parking-System)
