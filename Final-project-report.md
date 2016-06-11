@@ -1,8 +1,8 @@
 # ManTracker
-Use Nitrogen6x and Boe-Bot Car to implement ManTracking task
+I use Nitrogen6x and Boe-Bot Car to implement ManTracking task. The car will automatially track any person showed in the camera. 
 ## Concept
-Build a car that can track person. We can set the car in the site that shouldn't be intruded. Once some people intrude that area, the car will track the person and beep.   
-Use the techniques of skin detection by opencv, and transmit signal to the Boe-Bot car via Xbee. Beep once the car is near the guy! 
+Build a car that can track a person(not specific person). We can set the car in the site that shouldn't be intruded. Once some people intrude that area, the car will track the person and beep.   
+Use the techniques of skin detection implemented by opencv, and transmit signal to the Boe-Bot car via Xbee. Beep once the car is near the guy! 
 ## Hardware Requirement 
 - 1 Boe-Bot Car   
 ![](https://github.com/andrewliao11/ManTracker/blob/master/assets/boe-bot%20car.jpg?raw=true)
@@ -35,6 +35,8 @@ For Boe-Bot car
   4. run the code!
 
 ## Algorithm behind ManTracker
+
+### Skin Detection
 The ManTracker uses skin detection, detect human skin color through webcam. Once the response of skin is higher than the threshold, the Xbee will transmit the corresponding signal to the Boe-Bot car. Once the car is near the intruder, the car will stop and beep.
 
 skin detection algorithm:
@@ -56,11 +58,22 @@ for(int i = 0; i < src.rows; i++) {
     }
 }
 ```
+### Xbee
+Include the xbee library and declare for the device. Then we should check some different condition to our xbee and send the corresponding character(it will be fine to send a string, but here character is enough)
+```
+#include "xbee.h"
+xbee = new Xbee("/dev/ttyUSB0");
+if (count_middle<THRESHOLD&&count_left<THRESHOLD&&count_right<THRESHOLD){
+    // backward slowly
+    xbee->setDir('5');
+    xbee->start();
+    cout<<"backward"<<endl;
+}
+
+```
 
 ## Demo picture
 ![](https://github.com/andrewliao11/ManTracker/blob/master/assets/demo.png?raw=true)
 
 ## Reference 
 - [使用OpenCV做膚色偵測 ( Skin Color Detection using OpenCV )](http://ccw1986.blogspot.tw/2012/11/opencvycbcr.html)
-
-for more infomation, just head to [ManTracker](https://github.com/andrewliao11/ManTracker)
