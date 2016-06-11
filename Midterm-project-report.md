@@ -34,6 +34,7 @@ function keypress_handler(event){
     }
 }
 ```
+   
 2. Shortest way   
 Using the if-else like the following snippet to control the car direction. dist_x and dist_y denote the distance between the car and the parking spot, respectively.
 ```
@@ -42,6 +43,7 @@ if (dist_x>0 && dist_y>0){
     else    angle -= 2;
 }
 ```
+   
 3. Forward/Backward parking   
 The follow snippet is the pseudocode of the algorithm, using if-else, similar to the previous algo.
 ```
@@ -52,6 +54,7 @@ else
 ```
 **Here is the illustration of the above alogorithms(2,3):**
 ![](https://github.com/andrewliao11/ee240500/blob/master/illustration.png?raw=true)   
+
 4. Manual conrol by accelerometer   
 The key of using accelerometer is to access the data from it. I modify the kl25_sensors.c to output the data from the acceleromete, and use it to control the car in the way similar to keyboard handler.   
 [This line](https://github.com/andrewliao11/Self-Parking-System/blob/master/kl25_sensors.c#L122) is used for saving the data from accelerometer to a specific file(xdata.0  and xdata.1) and if we want to access the data from this file, just use the followinf snippet:
