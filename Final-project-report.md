@@ -1,6 +1,6 @@
 # ManTracker
 I use Nitrogen6x and Boe-Bot Car to implement ManTracking task. The car will automatially track any person showed in the camera. 
-## Concept
+## Basic Concept
 Build a car that can track a person(not specific person). We can set the car in the site that shouldn't be intruded. Once some people intrude that area, the car will track the person and beep.   
 Use the techniques of skin detection implemented by opencv, and transmit signal to the Boe-Bot car via Xbee. Beep once the car is near the guy! 
 ## Hardware Requirement 
@@ -9,7 +9,7 @@ Use the techniques of skin detection implemented by opencv, and transmit signal 
 - 1 Nitrogen6x board with opencv
 - 2 Xbee
 - 1 Webcam  
-   
+  
 
 ## Software requirement
 - [Opencv](http://opencv.org) on Nitrogen6x
@@ -17,8 +17,7 @@ Use the techniques of skin detection implemented by opencv, and transmit signal 
 - [qt](https://www.qt.io) for compileing code for Boe-Bot car
       - [installatino guide](https://github.com/andrewliao11/ManTracker/blob/master/skin_detection/README.md) 
 
-
-## Usage
+## How to run?
 For Nitrogen6x
   1. ~/Qt5.5.1/Tools/QtCreator/bin/qtcreator.sh // open qt  
   2. open the file in skin_detection/qt_opencv_2015.pro
@@ -69,8 +68,20 @@ if (count_middle<THRESHOLD&&count_left<THRESHOLD&&count_right<THRESHOLD){
     xbee->start();
     cout<<"backward"<<endl;
 }
-
 ```
+### Boe-Bot Control
+PING (ultrasound) is used to detect whether we are close to the targets or obstacles. The following snippet is the implementation of PING:
+```
+cmDist = ping_cm(19);
+print("cmDist = %d\n", cmDist);
+// Beep when the obstacle is less than 20 cm away
+if (cmDist<20){
+    stop();
+    freqout(4, 500, 6000);
+}
+```
+Once we are not stopped by the obstacles, we can go corresponding to the received signal from Xbee. To drive the car, we have to use the function ```servo_speed(PIN, SPEED)```.
+
 
 ## Demo picture
 ![](https://github.com/andrewliao11/ManTracker/blob/master/assets/demo.png?raw=true)
