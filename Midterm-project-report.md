@@ -1,14 +1,14 @@
-# Self-Parking System
+# **Self-Parking System**
 Implement self-parking system on website. All code are written in Javascript.
-## Concept
+## **Concept** 
 Nowadays, self-driving is a red hot topic in machine learning and computer vision. Here I implemented an algorithm to park the car autimatically(backward/forward parking). To make this more interactive, I provided the mode: manual control by keyboard(WASD) and accelerometer(connected to Nitrogen6x).
 
-## Requirement
+## **Requirement**
 1. Accelerometer
 2. Nitrogen6x
 3. Keyboard
  
-## 5 different modes
+## **5 different modes**
 1. Keyboard   
     Use keyboard to control the car.
 2. Shortest   
@@ -20,7 +20,7 @@ Nowadays, self-driving is a red hot topic in machine learning and computer visio
 5. Accelerometer   
     Use accelerometer connected with Nitrogen6x to control the car.
 
-## Algorithm behind Self-Parking System
+## **Algorithm behind Self-Parking System**
 1. Manual control by keyboard   
 Use keypress handler/ to detect whether there is any key being pressed.
 ```
@@ -70,10 +70,10 @@ if(jobject.time>timecycle){
 }
 ```
 
-## Additional: recording path on the screen 
+## **Additional: recording path on the screen** 
 Record the path on the screen, and flush whenever the change mode
 ![](https://github.com/andrewliao11/ee240500/blob/master/record_path.png?raw=true)
-## Demo video
+## **Demo video**
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/_JEWey38MZ0/0.jpg)](https://www.youtube.com/watch?v=_JEWey38MZ0)
 
-for more information, just head to [Self-Parking-System](https://github.com/andrewliao11/Self-Parking-System)
+for more information, just head to [**Self-Parking-System**](https://github.com/andrewliao11/Self-Parking-System)
