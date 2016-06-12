@@ -1,9 +1,9 @@
-# ManTracker
+# **ManTracker**
 I use Nitrogen6x and Boe-Bot Car to implement ManTracking task. The car will automatially track any person showed in the camera. 
-## Basic Concept
+## **Basic Concept**
 Build a car that can track a person(not specific person). We can set the car in the site that shouldn't be intruded. Once some people intrude that area, the car will track the person and beep.   
 Use the techniques of skin detection implemented by opencv, and transmit signal to the Boe-Bot car via Xbee. Beep once the car is near the guy! 
-## Hardware Requirement 
+## **Hardware Requirement** 
 - 1 Boe-Bot Car   
 ![](https://github.com/andrewliao11/ManTracker/blob/master/assets/boe-bot%20car.jpg?raw=true)
 - 1 Nitrogen6x board with opencv
@@ -11,13 +11,13 @@ Use the techniques of skin detection implemented by opencv, and transmit signal 
 - 1 Webcam  
   
 
-## Software requirement
+## **Software requirement**
 - [Opencv](http://opencv.org) on Nitrogen6x
       - [installatino guide](https://github.com/andrewliao11/ManTracker/blob/master/Propeller-Boe-Bot-Receiver/README.md) 
 - [qt](https://www.qt.io) for compileing code for Boe-Bot car
       - [installatino guide](https://github.com/andrewliao11/ManTracker/blob/master/skin_detection/README.md) 
 
-## How to run?
+## **How to run?**
 For Nitrogen6x
   1. ~/Qt5.5.1/Tools/QtCreator/bin/qtcreator.sh // open qt  
   2. open the file in skin_detection/qt_opencv_2015.pro
@@ -33,7 +33,7 @@ For Boe-Bot car
   ![](https://github.com/andrewliao11/ManTracker/blob/master/assets/XBee_BOE.png?raw=true)
   4. run the code!
 
-## Algorithm behind ManTracker
+## **Algorithm behind ManTracker**
 
 ### Skin Detection
 The ManTracker uses skin detection, detect human skin color through webcam. Once the response of skin is higher than the threshold, the Xbee will transmit the corresponding signal to the Boe-Bot car. Once the car is near the intruder, the car will stop and beep.
@@ -83,10 +83,10 @@ if (cmDist<20){
 Once we are not stopped by the obstacles, we can go corresponding to the received signal from Xbee. To drive the car, we have to use the function ```servo_speed(PIN, SPEED)```.
 
 
-## Demo picture
+## **Demo picture**
 ![](https://github.com/andrewliao11/ManTracker/blob/master/assets/demo.png?raw=true)
 
-## Reference 
+## **Reference** 
 - [使用OpenCV做膚色偵測 ( Skin Color Detection using OpenCV )](http://ccw1986.blogspot.tw/2012/11/opencvycbcr.html)
 
 for more information, just head to [**ManTracker**](https://github.com/andrewliao11/ManTracker)
