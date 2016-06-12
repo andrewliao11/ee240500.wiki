@@ -88,3 +88,5 @@ Once we are not stopped by the obstacles, we can go corresponding to the receive
 
 ## Reference 
 - [使用OpenCV做膚色偵測 ( Skin Color Detection using OpenCV )](http://ccw1986.blogspot.tw/2012/11/opencvycbcr.html)
+
+for more information, just head to [**ManTracker**](https://github.com/andrewliao11/ManTracker)
