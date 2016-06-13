@@ -12,9 +12,9 @@ Use the techniques of skin detection implemented by opencv, and transmit signal 
   
 
 ## **Software requirement**
-- [Opencv](http://opencv.org) on Nitrogen6x
+- [Opencv](http://opencv.org) for compiling code for Boe-Bot car
       - [installatino guide](https://github.com/andrewliao11/ManTracker/blob/master/Propeller-Boe-Bot-Receiver/README.md) 
-- [qt](https://www.qt.io) for compileing code for Boe-Bot car
+- [qt](https://www.qt.io) on Nitrogen6x
       - [installatino guide](https://github.com/andrewliao11/ManTracker/blob/master/skin_detection/README.md) 
 
 ## **How to run?**
